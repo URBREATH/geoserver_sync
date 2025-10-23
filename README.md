@@ -88,10 +88,6 @@ Provide details of the registry where the built image of this tool is stored.
 - **Version**: `0.0.2`
     
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](https://www.google.com/search?q=LICENSE "null") file for details.
-
 ## External technical resources
 
 List any external resources, such as documentation, libraries, or other resources.
